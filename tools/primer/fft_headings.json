@@ -1,0 +1,22 @@
+{
+ "5.6": {
+  "page": 14,
+  "title": "5.6 Making an FFT equaliser work without a cyclic prefix"
+ },
+ "5.7": {
+  "page": 14,
+  "title": "5.7 Recipe 1: divide by the channel in the frequency domain (circulant block solve)"
+ },
+ "5.8": {
+  "page": 14,
+  "title": "5.8 Recipe 2: design a short filter, apply it with overlap-save FFTs"
+ },
+ "5.9": {
+  "page": 15,
+  "title": "5.9 What the measurements say"
+ },
+ "5.10": {
+  "page": 17,
+  "title": "5.10 The cost, and when an FFT equaliser is the right choice"
+ }
+}
