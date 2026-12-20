@@ -62,4 +62,7 @@ Two results worth keeping:
 - Standards: MIL-STD-188-110D Appendix D; ITU-R F.1487 (Watterson channel model).
 - Everything labelled "measured" was produced by `tutorial/ref_eq.py` on the described geometry.
 
-No licence file is included in this repository yet.
+## Licence
+
+MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Charles Brain. The licence covers the code,
+the two documents (markdown and PDF) and the build scripts in this repository.
